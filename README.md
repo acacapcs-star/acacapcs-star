@@ -121,6 +121,8 @@ PDF 版的學習資料表中，連結無法/不一定可直接點擊。以下整
 | 狀態管理互動演繹 | [線上展示](https://monumental-manatee-25d736.netlify.app/state-demo.html) |
 
 ### MISLAB NOTION自行整理之筆記
+| 內容 | 連結 |
+| --- | ---|
 | 機器學習基礎 | [HackMD](https://hackmd.io/@acacapcsStar/r1Yerq2TGe) |
 | 深度神經網絡 |[HackMD](https://hackmd.io/@acacapcsStar/rJ71WaCTMe)|
 | RNN與注意力機制|[HackMD](https://hackmd.io/@acacapcsStar/SkHQ1a0Tzg)|
