@@ -119,6 +119,8 @@ PDF 版的學習資料表中，連結無法/不一定可直接點擊。以下整
 | Dart 語言基礎（12 章節） | [HackMD](https://hackmd.io/@acacapcsStar/ByZJxQ4wGg) |
 | Dart 語言進階 | [HackMD](https://hackmd.io/@acacapcsStar/HyiZx1mPfl) |
 | 狀態管理互動演繹 | [線上展示](https://monumental-manatee-25d736.netlify.app/state-demo.html) |
+
+### MISLAB NOTION自行整理之筆記
 | 機器學習基礎 | [HackMD](https://hackmd.io/@acacapcsStar/r1Yerq2TGe) |
 | 深度神經網絡 |[HackMD](https://hackmd.io/@acacapcsStar/rJ71WaCTMe)|
 | RNN與注意力機制|[HackMD](https://hackmd.io/@acacapcsStar/SkHQ1a0Tzg)|
