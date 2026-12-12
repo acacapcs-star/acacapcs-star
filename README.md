@@ -128,6 +128,7 @@ PDF 版的學習資料表中，連結無法/不一定可直接點擊。以下整
 | RNN與注意力機制|[HackMD](https://hackmd.io/@acacapcsStar/SkHQ1a0Tzg)|
 | Pose Estimation|[HackMD](https://hackmd.io/@acacapcsStar/HkeK2nATzx)|
 | Reinforce Learning|[HackMD](https://hackmd.io/@acacapcsStar/rkHEirrx7x)|
+| Reinforce Learning下|[HackMD](https://hackmd.io/@acacapcsStar/r17HnCqxXg)|
 
 ### 研究與研習
 
